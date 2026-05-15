@@ -163,4 +163,5 @@ npm run dev
 
 ## License
 
-[MIT](LICENSE) © 2026 LeDucDiLac
+[MIT](LICENSE) © 2026 Strike Robot
+
